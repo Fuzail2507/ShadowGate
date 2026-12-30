@@ -2,12 +2,14 @@ from pathlib import Path
 
 SEVERITY = {
     "API1_BOLA": "HIGH",
+    "API2_BROKEN_AUTH": "HIGH",
     "API9_ZOMBIE": "MEDIUM",
     "API9_SHADOW": "MEDIUM",
 }
 
 REMEDIATION = {
     "API1_BOLA": "Check object ownership in the backend (e.g., confirm order.owner == current_user) before returning data.",
+    "API2_BROKEN_AUTH": "Require valid authentication on protected routes and reject missing or invalid tokens with 401/403.",
     "API9_ZOMBIE": "Decommission legacy API versions or enforce strict deprecation and auth controls.",
     "API9_SHADOW": "Remove unapproved debug routes from public exposure or register them in your API inventory.",
 }
