@@ -1,0 +1,7 @@
+.venv/
+.venv-1/
+__pycache__/
+*.py[cod]
+reports/latest.json
+reports/latest.md
+.vscode/

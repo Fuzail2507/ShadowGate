@@ -1,0 +1,1 @@
+"""ShadowGate scanner package."""
